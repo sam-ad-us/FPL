@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A cricket stadium under the lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1596483282249-5c54c053351f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjUmlja2V0JTIwc3RhZGl1bXxlbnwwfHx8fDE3NTg3MjMzOTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cricket stadium"
+    },
+    {
+      "id": "team-member-1",
+      "description": "Logo for Champions XI",
+      "imageUrl": "https://ik.imagekit.io/fplofficial01/old%20FLP%20Imgs/Champions%2011.jpg?updatedAt=1759067341546",
+      "imageHint": "team logo"
+    },
+    {
+      "id": "team-member-2",
+      "description": "Logo for Town Star 11",
+      "imageUrl": "https://ik.imagekit.io/fplofficial01/old%20FLP%20Imgs/Town%20Star%2011.jpg?updatedAt=1759067342547",
+      "imageHint": "team logo"
+    },
+    {
+      "id": "team-member-3",
+      "description": "Logo for Brother's 11",
+      "imageUrl": "https://ik.imagekit.io/fplofficial01/old%20FLP%20Imgs/Brother's%2011.jpg?updatedAt=1759067342897",
+      "imageHint": "team logo"
+    },
+    {
+      "id": "team-member-4",
+      "description": "Logo for Range Hitter",
+      "imageUrl": "https://ik.imagekit.io/fplofficial01/old%20FLP%20Imgs/Range%C2%A0Hitter.jpg?updatedAt=1759067342279",
+      "imageHint": "team logo"
+    }
+  ]
+}
